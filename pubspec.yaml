@@ -1,0 +1,19 @@
+name: media_journal
+description: A simple MediaJournal app for Modul W7-8
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.2.0
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  video_player: ^2.10.0
+  cupertino_icons: ^1.0.2
+
+flutter:
+  uses-material-design: true
